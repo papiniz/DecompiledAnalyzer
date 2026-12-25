@@ -1,0 +1,29 @@
+Windows Registry Editor Version 5.00
+
+; DecompiledAnalyser - Windows Context Menu Kurulumu
+; Sag tik: "Analyze with DecompiledAnalyser"
+
+; EXE dosyalari icin Sandbox Analizi & Gecikmeli Edinim
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.exe\shell\DecompiledAnalyser]
+@="Analyze with DecompiledAnalyser"
+"Icon"="\"C:\\Users\\bilgi\\Desktop\\DecompiledAnalyser\\DecompiledAnalyser.exe\""
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.exe\shell\DecompiledAnalyser\command]
+@="\"C:\\Users\\bilgi\\Desktop\\DecompiledAnalyser\\DecompiledAnalyser.exe\" --analyze-exe \"%1\""
+
+; C kaynak dosyalari icin Decompile Analizi
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.c\shell\DecompiledAnalyser]
+@="Analyze with DecompiledAnalyser"
+"Icon"="\"C:\\Users\\bilgi\\Desktop\\DecompiledAnalyser\\DecompiledAnalyser.exe\""
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.c\shell\DecompiledAnalyser\command]
+@="\"C:\\Users\\bilgi\\Desktop\\DecompiledAnalyser\\DecompiledAnalyser.exe\" --input \"%1\""
+
+; CPP kaynak dosyalari icin Decompile Analizi
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.cpp\shell\DecompiledAnalyser]
+@="Analyze with DecompiledAnalyser"
+"Icon"="\"C:\\Users\\bilgi\\Desktop\\DecompiledAnalyser\\DecompiledAnalyser.exe\""
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.cpp\shell\DecompiledAnalyser\command]
+@="\"C:\\Users\\bilgi\\Desktop\\DecompiledAnalyser\\DecompiledAnalyser.exe\" --input \"%1\""
+

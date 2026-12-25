@@ -1,0 +1,8 @@
+Windows Registry Editor Version 5.00
+
+; DecompiledAnalyser - Windows Context Menu Kaldirma
+
+[-HKEY_CLASSES_ROOT\SystemFileAssociations\.exe\shell\DecompiledAnalyser]
+[-HKEY_CLASSES_ROOT\SystemFileAssociations\.c\shell\DecompiledAnalyser]
+[-HKEY_CLASSES_ROOT\SystemFileAssociations\.cpp\shell\DecompiledAnalyser]
+

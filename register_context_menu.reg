@@ -1,0 +1,24 @@
+Windows Registry Editor Version 5.00
+
+; .c ve .cpp kaynak kodlari icin baglam menusu (Decompile C Triage)
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.c\shell\DecompiledAnalyser]
+@="DecompiledAnalyser ile Analiz Et"
+"Icon"="\"C:\\Users\\bilgi\\Desktop\\DecompiledAnalyser\\DecompiledAnalyser.exe\""
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.c\shell\DecompiledAnalyser\command]
+@="\"C:\\Users\\bilgi\\Desktop\\DecompiledAnalyser\\DecompiledAnalyser.exe\" --input \"%1\""
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.cpp\shell\DecompiledAnalyser]
+@="DecompiledAnalyser ile Analiz Et"
+"Icon"="\"C:\\Users\\bilgi\\Desktop\\DecompiledAnalyser\\DecompiledAnalyser.exe\""
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.cpp\shell\DecompiledAnalyser\command]
+@="\"C:\\Users\\bilgi\\Desktop\\DecompiledAnalyser\\DecompiledAnalyser.exe\" --input \"%1\""
+
+; .exe dosyalari icin baglam menusu (Air-Gapped Sandbox, Delayed Dump & PE Analizi)
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.exe\shell\DecompiledAnalyser]
+@="DecompiledAnalyser (Sandbox Dump & Triage)"
+"Icon"="\"C:\\Users\\bilgi\\Desktop\\DecompiledAnalyser\\DecompiledAnalyser.exe\""
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.exe\shell\DecompiledAnalyser\command]
+@="\"C:\\Users\\bilgi\\Desktop\\DecompiledAnalyser\\DecompiledAnalyser.exe\" --analyze-exe \"%1\""

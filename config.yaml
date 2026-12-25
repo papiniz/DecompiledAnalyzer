@@ -1,0 +1,37 @@
+engine:
+  parallel_workers: 8
+  chunk_strategy: "ast_function_boundary"
+  max_function_lines: 2000
+  strip_ida_comments: false
+
+signatures:
+  evasion:
+    - "IsDebuggerPresent"
+    - "CheckRemoteDebuggerPresent"
+    - "NtQueryInformationProcess"
+    - "VirtualProtect"
+    - "OutputDebugString"
+  injection:
+    - "VirtualAllocEx"
+    - "WriteProcessMemory"
+    - "CreateRemoteThread"
+    - "QueueUserAPC"
+    - "NtMapViewOfSection"
+    - "RtlCreateUserThread"
+  persistence:
+    - "RegSetValueExA"
+    - "RegSetValueExW"
+    - "CreateServiceA"
+    - "CreateServiceW"
+  cryptography:
+    - "CryptEncrypt"
+    - "BCryptEncrypt"
+    - "CryptGenRandom"
+
+export:
+  format:
+    - "markdown"
+    - "json"
+    - "html"
+  include_full_callgraph: true
+
